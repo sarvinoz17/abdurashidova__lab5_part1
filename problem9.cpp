@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+    cout << "Enter n: ";
+    cin >> n;
+
+    for (int i = 1; i <= n; i++) {
+        int term = i * i;
+        sum += term;
+
+        if (i == n)
+            cout << i << "*" << i << "=" << term << endl;
+        else
+            cout << i << "*" << i << "-" << term << endl;
+    }
+
+    cout << "Sum = " << sum << endl;
+
+    return 0;
+}
